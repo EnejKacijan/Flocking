@@ -1,0 +1,55 @@
+morje.png
+size: 2048, 1202
+format: RGBA8888
+filter: MipMapLinearLinear, Linear
+repeat: none
+n0
+  bounds: 1842, 6, 23, 48
+n1
+  bounds: 1877, 6, 23, 48
+n2
+  bounds: 1912, 6, 23, 48
+n3
+  bounds: 1947, 6, 23, 48
+n4
+  bounds: 1982, 6, 23, 48
+n5
+  bounds: 2017, 6, 23, 48
+n6
+  bounds: 6, 106, 23, 48
+n7
+  bounds: 41, 106, 23, 48
+n8
+  bounds: 76, 106, 23, 48
+n9
+  bounds: 111, 106, 23, 48
+stevec
+  bounds: 146, 106, 188, 68
+naslov
+  bounds: 346, 106, 376, 110
+premor
+  bounds: 734, 106, 96, 96
+naprej
+  bounds: 842, 106, 96, 96
+ponovi
+  bounds: 950, 106, 96, 96
+pomoc
+  bounds: 1058, 106, 96, 96
+zapri
+  bounds: 1166, 106, 96, 96
+pravilo0st0
+  bounds: 1274, 106, 308, 100
+pravilo0st1
+  bounds: 1594, 106, 308, 100
+pravilo1st0
+  bounds: 6, 228, 398, 100
+pravilo1st1
+  bounds: 416, 228, 398, 100
+pravilo2st0
+  bounds: 826, 228, 398, 100
+pravilo2st1
+  bounds: 1236, 228, 398, 100
+pavza
+  bounds: 1646, 228, 376, 84
+navodila
+  bounds: 6, 340, 1120, 854
